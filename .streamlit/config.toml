@@ -1,0 +1,6 @@
+[theme]
+backgroundColor = "#e0e7ff"         # pastel blue
+secondaryBackgroundColor = "#fce7f3" # pastel pink
+primaryColor = "#c4b5fd"            # pastel purple
+textColor = "#22223b"
+font = "sans serif"
